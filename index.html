@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luna Beauty Studio – Luxury Makeup & Beauty Services</title>
+    <meta name="description" content="Luna Beauty Studio offers premium bridal, party, and everyday makeup services with certified artists, international products and personalized looks. Book an appointment now!" />
+    <!-- Open Graph -->
+    <meta property="og:title" content="Luna Beauty Studio – Luxury Makeup & Beauty Services" />
+    <meta property="og:description" content="Elegant, modern, and premium beauty services for weddings, events and daily glam." />
+    <meta property="og:image" content="assets/images/hero.jpg" />
+    <meta property="og:url" content="https://luna-beauty.example.com" />
+    <meta property="og:type" content="website" />
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Luna Beauty Studio – Luxury Makeup & Beauty Services" />
+    <meta name="twitter:description" content="Elegant, modern, and premium beauty services for weddings, events and daily glam." />
+    <meta name="twitter:image" content="assets/images/hero.jpg" />
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"BeautySalon","name":"Luna Beauty Studio","description":"Luxury makeup and beauty services","telephone":"+919999999999","address":{"@type":"PostalAddress","streetAddress":"1234 Rose Avenue","addressLocality":"Mumbai","addressCountry":"IN"},"openingHours":"Mo-Sa 09:00-20:00","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"650"}}
+    </script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <!-- AOS (Animate On Scroll) -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+    <!-- ▸ Floating WhatsApp Button -->
+    <a href="https://wa.me/919999999999?text=Hi!%20I%20would%20like%20to%20book%20a%20beauty%20appointment." 
+       class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- ▸ Toast Notification -->
+    <div id="toast" role="alert" aria-live="polite"></div>
+
+    <!-- ══════════════════════════════════════
+         HEADER / NAV
+    ══════════════════════════════════════ -->
+    <header class="sticky-header" id="header">
+        <div class="container nav-container">
+            <a href="#hero" class="logo" aria-label="Luna Beauty Studio Home">
+                <img src="assets/images/logo.png" alt="Luna Beauty Studio Logo" loading="eager" />
+            </a>
+            <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+                <ul>
+                    <li><a href="#hero"         id="nav-home">Home</a></li>
+                    <li><a href="#about"        id="nav-about">About</a></li>
+                    <li><a href="#services"     id="nav-services">Services</a></li>
+                    <li><a href="#gallery"      id="nav-gallery">Portfolio</a></li>
+                    <li><a href="#testimonials" id="nav-testimonials">Reviews</a></li>
+                    <li><a href="#blog"         id="nav-blog">Blog</a></li>
+                    <li><a href="#contact"      id="nav-contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ══════════════════════════════════════
+         HERO
+    ══════════════════════════════════════ -->
+    <section class="hero" id="hero" style="background-image: url('assets/images/hero.jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+            <div class="hero-badge">✦ Luxury Beauty Studio ✦</div>
+            <h1 class="hero-title">
+                Enhancing Beauty,<br />
+                <span>Creating Confidence</span>
+            </h1>
+            <p class="hero-subtitle">
+                Expert makeup artistry for brides, events, and every moment that deserves to shine.
+            </p>
+            <div class="hero-cta">
+                <a href="#contact" class="btn primary-btn" id="hero-book-btn">
+                    <i class="fas fa-calendar-check"></i>&nbsp; Book Appointment
+                </a>
+                <a href="https://wa.me/919999999999?text=Hi!%20I%20would%20like%20to%20book%20a%20beauty%20appointment."
+                   class="btn secondary-btn" target="_blank" rel="noopener" id="hero-whatsapp-btn">
+                    <i class="fab fa-whatsapp"></i>&nbsp; Chat on WhatsApp
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll" aria-hidden="true">
+            <span>Scroll</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <main>
+
+    <!-- ══════════════════════════════════════
+         ABOUT
+    ══════════════════════════════════════ -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-inner">
+                <div class="about-image" data-aos="fade-right">
+                    <img src="assets/images/gallery1.jpg" alt="Luna Beauty Studio artist at work" loading="lazy" />
+                </div>
+                <div class="about-text" data-aos="fade-left">
+                    <h2>About Luna Beauty Studio</h2>
+                    <div class="section-divider"></div>
+                    <p>
+                        Founded in 2016, Luna Beauty Studio has been Mumbai's trusted destination for luxury makeup artistry. 
+                        Our certified artists bring over <strong>8 years of experience</strong>, blending traditional techniques 
+                        with modern trends to create looks that last and make you glow.
+                    </p>
+                    <p>
+                        We partner with internationally acclaimed brands — MAC, Huda Beauty, NARS — and follow strict hygiene 
+                        standards, because your comfort and confidence come first.
+                    </p>
+                    <ul class="about-list">
+                        <li><i class="fas fa-check-circle"></i> Internationally Certified Artist</li>
+                        <li><i class="fas fa-check-circle"></i> Premium International Products</li>
+                        <li><i class="fas fa-check-circle"></i> Strict Hygienic Practices</li>
+                        <li><i class="fas fa-check-circle"></i> Fully Personalized Looks</li>
+                        <li><i class="fas fa-check-circle"></i> Home Service Available</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         SERVICES
+    ══════════════════════════════════════ -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 data-aos="fade-up">Our Services</h2>
+            <div class="section-divider" data-aos="fade-up" data-aos-delay="50"></div>
+            <p class="section-sub" data-aos="fade-up" data-aos-delay="100">
+                Tailored beauty experiences crafted with artistry and care
+            </p>
+            <div class="service-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="service-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Bridal Makeup</h3>
+                    <p>Elegant, long-lasting bridal looks crafted for your perfect day.</p>
+                    <p class="price">From ₹5,000</p>
+                    <a href="#contact" class="btn small-btn" id="svc-bridal-btn">Book Now</a>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="80">
+                    <div class="service-icon"><i class="fas fa-star"></i></div>
+                    <h3>Party Makeup</h3>
+                    <p>Vibrant, glamorous looks for any celebration or event.</p>
+                    <p class="price">From ₹2,500</p>
+                    <a href="#contact" class="btn small-btn" id="svc-party-btn">Book Now</a>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="160">
+                    <div class="service-icon"><i class="fas fa-camera"></i></div>
+                    <h3>HD Makeup</h3>
+                    <p>Flawless airbrush-finish for high-resolution photos and film.</p>
+                    <p class="price">From ₹3,000</p>
+                    <a href="#contact" class="btn small-btn" id="svc-hd-btn">Book Now</a>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="service-icon"><i class="fas fa-wind"></i></div>
+                    <h3>Airbrush Makeup</h3>
+                    <p>Ultra-light, long-wearing makeup using professional airbrush tools.</p>
+                    <p class="price">From ₹3,500</p>
+                    <a href="#contact" class="btn small-btn" id="svc-airbrush-btn">Book Now</a>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="80">
+                    <div class="service-icon"><i class="fas fa-magic"></i></div>
+                    <h3>Hairstyling</h3>
+                    <p>From intricate bridal updos to sleek modern blowouts.</p>
+                    <p class="price">From ₹1,500</p>
+                    <a href="#contact" class="btn small-btn" id="svc-hair-btn">Book Now</a>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="160">
+                    <div class="service-icon"><i class="fas fa-gem"></i></div>
+                    <h3>Nail Art</h3>
+                    <p>Custom nail designs from classic elegance to bold statement looks.</p>
+                    <p class="price">From ₹800</p>
+                    <a href="#contact" class="btn small-btn" id="svc-nail-btn">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         GALLERY / PORTFOLIO
+    ══════════════════════════════════════ -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2 data-aos="fade-up">Portfolio</h2>
+            <div class="section-divider" data-aos="fade-up" data-aos-delay="50"></div>
+            <p class="section-sub" data-aos="fade-up" data-aos-delay="100">
+                A glimpse of the beauty we create every day
+            </p>
+            <div class="masonry-grid" id="masonryGrid">
+                <img src="assets/images/gallery1.jpg" alt="Bridal transformation" loading="lazy" class="gallery-item" />
+                <img src="assets/images/gallery2.jpg" alt="Party makeup look" loading="lazy" class="gallery-item" />
+                <img src="assets/images/gallery3.jpg" alt="Hair styling updo" loading="lazy" class="gallery-item" />
+                <img src="assets/images/gallery4.jpg" alt="Engagement makeup" loading="lazy" class="gallery-item" />
+                <img src="assets/images/gallery5.jpg" alt="Photoshoot editorial makeup" loading="lazy" class="gallery-item" />
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         WHY CHOOSE US
+    ══════════════════════════════════════ -->
+    <section class="why-choose" id="why-choose">
+        <div class="container">
+            <h2 data-aos="fade-up">Why Choose Us?</h2>
+            <div class="section-divider" data-aos="fade-up" data-aos-delay="50"></div>
+            <div class="icon-grid">
+                <div class="icon-card" data-aos="zoom-in" data-aos-delay="0">
+                    <i class="fas fa-certificate"></i>
+                    <span>Certified Artist</span>
+                </div>
+                <div class="icon-card" data-aos="zoom-in" data-aos-delay="60">
+                    <i class="fas fa-gem"></i>
+                    <span>Premium Products</span>
+                </div>
+                <div class="icon-card" data-aos="zoom-in" data-aos-delay="120">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Hygienic Practices</span>
+                </div>
+                <div class="icon-card" data-aos="zoom-in" data-aos-delay="180">
+                    <i class="fas fa-user-check"></i>
+                    <span>Personalized Looks</span>
+                </div>
+                <div class="icon-card" data-aos="zoom-in" data-aos-delay="240">
+                    <i class="fas fa-home"></i>
+                    <span>Home Service</span>
+                </div>
+                <div class="icon-card" data-aos="zoom-in" data-aos-delay="300">
+                    <i class="fas fa-smile-beam"></i>
+                    <span>500+ Happy Clients</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         STATISTICS
+    ══════════════════════════════════════ -->
+    <section class="stats" id="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="0">
+                    <span class="counter" data-target="500">0</span>
+                    <span class="stat-label">Happy Clients</span>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="80">
+                    <span class="counter" data-target="8">0</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="160">
+                    <span class="counter" data-target="1200">0</span>
+                    <span class="stat-label">Makeovers Done</span>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="240">
+                    <span class="counter" data-target="4.9">0</span>
+                    <span class="stat-label">★ Average Rating</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         TESTIMONIALS
+    ══════════════════════════════════════ -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 data-aos="fade-up">Client Reviews</h2>
+            <div class="section-divider" data-aos="fade-up" data-aos-delay="50"></div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="testimonial-top">
+                        <img src="assets/images/testimonial1.jpg" alt="Ananya Patel" loading="lazy" class="client-photo" />
+                        <div class="client-info">
+                            <p class="client-name">Ananya Patel</p>
+                            <p class="client-event">Bridal Makeup</p>
+                        </div>
+                    </div>
+                    <div class="rating">★★★★★</div>
+                    <p class="review">My bridal makeup stayed flawless for over 14 hours. I received endless compliments from every guest at the wedding!</p>
+                </div>
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimonial-top">
+                        <img src="assets/images/testimonial2.jpg" alt="Riya Sharma" loading="lazy" class="client-photo" />
+                        <div class="client-info">
+                            <p class="client-name">Riya Sharma</p>
+                            <p class="client-event">Birthday Makeup</p>
+                        </div>
+                    </div>
+                    <div class="rating">★★★★★</div>
+                    <p class="review">The party makeup was vibrant and lasted all night. The team was so professional and made me feel like a celebrity!</p>
+                </div>
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonial-top">
+                        <img src="assets/images/testimonial1.jpg" alt="Priya Mehta" loading="lazy" class="client-photo" />
+                        <div class="client-info">
+                            <p class="client-name">Priya Mehta</p>
+                            <p class="client-event">HD Makeup</p>
+                        </div>
+                    </div>
+                    <div class="rating">★★★★★</div>
+                    <p class="review">Absolutely stunning HD makeup for my photoshoot. Every detail was perfect — worth every rupee!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         GOOGLE RATING
+    ══════════════════════════════════════ -->
+    <section class="google-rating">
+        <div class="container">
+            <div class="google-card" data-aos="zoom-in">
+                <div class="google-logo">
+                    <span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span>
+                    &nbsp;Rating
+                </div>
+                <div class="stars">★★★★★</div>
+                <div class="rating-score">4.9 / 5</div>
+                <p class="rating-count">Based on 650+ verified reviews</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         BLOG
+    ══════════════════════════════════════ -->
+    <section class="blog" id="blog">
+        <div class="container">
+            <h2 data-aos="fade-up">Beauty Blog</h2>
+            <div class="section-divider" data-aos="fade-up" data-aos-delay="50"></div>
+            <p class="section-sub" data-aos="fade-up" data-aos-delay="100">
+                Tips, trends, and beauty secrets from our experts
+            </p>
+            <div class="blog-grid">
+                <div class="blog-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="blog-thumb">
+                        <img src="assets/images/blog1.jpg" alt="Bridal Makeup Trends" loading="lazy" />
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="category">Trends</span>
+                            <span class="date">Sep 1, 2026</span>
+                        </div>
+                        <h3>Top Bridal Makeup Trends This Year</h3>
+                        <p>Discover the hottest bridal makeup looks captivating weddings across the globe.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="blog-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="blog-thumb">
+                        <img src="assets/images/gallery2.jpg" alt="Skincare before makeup" loading="lazy" />
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="category">Skincare</span>
+                            <span class="date">Aug 15, 2026</span>
+                        </div>
+                        <h3>Why Your Skin Prep Matters Before Makeup</h3>
+                        <p>Flawless makeup starts with flawless skin. Here's how to prep like a pro.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="blog-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="blog-thumb">
+                        <img src="assets/images/gallery3.jpg" alt="Party looks" loading="lazy" />
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="category">Party Glam</span>
+                            <span class="date">Aug 5, 2026</span>
+                        </div>
+                        <h3>5 Party Makeup Looks for Every Skin Tone</h3>
+                        <p>From subtle shimmer to bold drama — find your perfect party look.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         FAQ
+    ══════════════════════════════════════ -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 data-aos="fade-up">Frequently Asked Questions</h2>
+            <div class="section-divider" data-aos="fade-up" data-aos-delay="50"></div>
+            <div class="accordion" data-aos="fade-up" data-aos-delay="100">
+                <div class="accordion-item">
+                    <button class="accordion-header" id="faq-1">
+                        How long does bridal makeup last?
+                        <span class="acc-icon"><i class="fas fa-plus"></i></span>
+                    </button>
+                    <div class="accordion-body">Our bridal makeup is designed to stay flawless for 12–14 hours with proper setting techniques and products.</div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header" id="faq-2">
+                        Do you provide home service?
+                        <span class="acc-icon"><i class="fas fa-plus"></i></span>
+                    </button>
+                    <div class="accordion-body">Yes! We offer home service across Mumbai and nearby locations. Travel charges may apply depending on distance.</div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header" id="faq-3">
+                        Can I book a trial session?
+                        <span class="acc-icon"><i class="fas fa-plus"></i></span>
+                    </button>
+                    <div class="accordion-body">Absolutely! We recommend a trial session at least 2–3 weeks before your event so we can perfect your look together.</div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header" id="faq-4">
+                        Which brands and products do you use?
+                        <span class="acc-icon"><i class="fas fa-plus"></i></span>
+                    </button>
+                    <div class="accordion-body">We use premium international brands including MAC, Huda Beauty, NARS, Charlotte Tilbury, and more — all tested for skin safety.</div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header" id="faq-5">
+                        How far in advance should I book?
+                        <span class="acc-icon"><i class="fas fa-plus"></i></span>
+                    </button>
+                    <div class="accordion-body">We recommend booking at least 1 month in advance for weddings and large events. Weekends fill up quickly!</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         INSTAGRAM
+    ══════════════════════════════════════ -->
+    <section class="instagram" id="instagram">
+        <div class="container">
+            <h2 data-aos="fade-up">Follow Us on Instagram</h2>
+            <div class="section-divider" data-aos="fade-up" data-aos-delay="50"></div>
+            <div class="insta-grid" data-aos="fade-up" data-aos-delay="100">
+                <div class="insta-item">
+                    <img src="assets/images/insta1.jpg" alt="Instagram post 1" loading="lazy" />
+                    <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+                </div>
+                <div class="insta-item">
+                    <img src="assets/images/insta2.jpg" alt="Instagram post 2" loading="lazy" />
+                    <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+                </div>
+                <div class="insta-item">
+                    <img src="assets/images/insta3.jpg" alt="Instagram post 3" loading="lazy" />
+                    <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+                </div>
+                <div class="insta-item">
+                    <img src="assets/images/insta4.jpg" alt="Instagram post 4" loading="lazy" />
+                    <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+                </div>
+                <div class="insta-item">
+                    <img src="assets/images/insta5.jpg" alt="Instagram post 5" loading="lazy" />
+                    <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+                </div>
+                <div class="insta-item">
+                    <img src="assets/images/insta6.jpg" alt="Instagram post 6" loading="lazy" />
+                    <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+                </div>
+            </div>
+            <div class="insta-cta" data-aos="fade-up">
+                <a href="https://instagram.com" target="_blank" rel="noopener" class="insta-btn" id="insta-follow-btn">
+                    <i class="fab fa-instagram"></i> @lunabeautystudio
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         CONTACT
+    ══════════════════════════════════════ -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 data-aos="fade-up">Book an Appointment</h2>
+            <div class="section-divider" data-aos="fade-up" data-aos-delay="50"></div>
+            <p class="section-sub" data-aos="fade-up" data-aos-delay="100">
+                Fill in the form below and we'll get back to you within 24 hours
+            </p>
+            <div class="contact-grid">
+                <div class="contact-info-card" data-aos="fade-right">
+                    <h3>Get in Touch</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 1234 Rose Avenue, Bandra West, Mumbai – 400050</p>
+                    <p><i class="fas fa-phone"></i> +91 99999 99999</p>
+                    <p><i class="fas fa-envelope"></i> contact@lunabeautystudio.com</p>
+                    <p><i class="fas fa-clock"></i> Mon – Sat: 9 AM – 8 PM</p>
+                    <div class="map-placeholder" id="mapPlaceholder">
+                        <i class="fas fa-map-marker-alt" style="margin-right:6px;"></i> Google Map Embed Here
+                    </div>
+                </div>
+                <form id="inquiryForm" class="inquiry-form" data-aos="fade-left" novalidate>
+                    <h3>Send an Inquiry</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fname">Full Name *</label>
+                            <input type="text" id="fname" name="name" placeholder="Your full name" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="fphone">Mobile Number *</label>
+                            <input type="tel" id="fphone" name="phone" placeholder="+91 00000 00000" required />
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="femail">Email Address</label>
+                            <input type="email" id="femail" name="email" placeholder="you@email.com" />
+                        </div>
+                        <div class="form-group">
+                            <label for="fdate">Appointment Date *</label>
+                            <input type="date" id="fdate" name="date" required />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="fservice">Service *</label>
+                        <select id="fservice" name="service" required>
+                            <option value="" disabled selected>Select a Service</option>
+                            <option>Bridal Makeup</option>
+                            <option>Party Makeup</option>
+                            <option>HD Makeup</option>
+                            <option>Airbrush Makeup</option>
+                            <option>Hairstyling</option>
+                            <option>Saree Draping</option>
+                            <option>Nail Art</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="fmessage">Additional Message</label>
+                        <textarea id="fmessage" name="message" rows="3" placeholder="Any specific requirements or questions…"></textarea>
+                    </div>
+                    <button type="submit" class="btn primary-btn" id="form-submit-btn">
+                        <i class="fas fa-paper-plane"></i>&nbsp; Send Inquiry
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- ══════════════════════════════════════
+         FOOTER
+    ══════════════════════════════════════ -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="assets/images/logo.png" alt="Luna Beauty Studio" class="footer-logo" />
+                    <p>Luxury makeup artistry and beauty services in Mumbai. Certified artists, premium products, and personalized experiences for every occasion.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#gallery">Portfolio</a></li>
+                        <li><a href="#testimonials">Reviews</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Bridal Makeup</a></li>
+                        <li><a href="#services">Party Makeup</a></li>
+                        <li><a href="#services">HD Makeup</a></li>
+                        <li><a href="#services">Hairstyling</a></li>
+                        <li><a href="#services">Nail Art</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Luna Beauty Studio. All rights reserved.</span>
+                <span>
+                    <a href="#">Privacy Policy</a> &nbsp;|&nbsp;
+                    <a href="#">Terms of Service</a>
+                </span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ══════════════════════════════════════
+         SCRIPTS
+    ══════════════════════════════════════ -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        AOS.init({ once: true, duration: 850, easing: 'ease-out-cubic' });
+    </script>
+</body>
+</html>
